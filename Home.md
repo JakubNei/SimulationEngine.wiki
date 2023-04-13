@@ -1,0 +1,24 @@
+## General Goal / Big Picture 
+
+Generally the goal is to create program when common people (as well as scientest) can interact with molecules and gain intuitive experience about their behaviour.
+  * *How it would feek like to live in the world of molecules*
+
+This means:
+
+* Be able ***touch*** molecules and
+
+1) Chemical Reactions (Change colvalent bonds)  
+* cause chemical reaction by your touch
+   * E.g. bu pulling atoms appart, or pushing atoms in place (like mechanochemistry)
+   * See which ways the atoms like to interact and which way not (pushing and pulling atoms in some places/directions will yield chemical reaction, in other not)  
+
+1) Non-covalent interacitions between molecules
+ * Molecules like to organized into structures (crystals, layers, ...) due to non-covalent bonds which are weaker than chemical interatctions
+ * The advantage is that non-covalent interaction keep the molecule chemically un-affected (you cannot break it), so you can play with that like with well-defined LEGO-pieces and ( e.g. [Two-dimensional supramolecular chemistry with molecular Tinkertoys](https://www.pnas.org/doi/10.1073/pnas.052016299), [tinker-toys-chemists](https://www.afcea.org/signal-media/tinker-toys-chemists), [Diversifying Databases of Metal Organic Frameworks for High-Throughput Computational Screenin](https://pubs.acs.org/doi/10.1021/acsami.1c16220) )
+
+## References / Inspirations
+
+* [Molecular Manipulation Lab, Cristian Wagner, Julich](http://momalab.org/) 
+    * [Movie: Artificial Intelligence plays nanoLEGO](https://www.youtube.com/watch?v=MU9AMczMeN4)
+* [FoldIt: Protein Folding Game](https://fold.it/) 
+* [Nano-Car Race](https://www.cnrs.fr/en/nanocar-race-ii-smallest-big-race-back)
