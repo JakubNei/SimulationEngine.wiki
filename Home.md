@@ -6,12 +6,13 @@ Generally the goal is to create program where common people (as well as scientis
 This means:
 
 * Be able ***touch*** molecules and do with them
-   1) Chemical Reactions (Change colvalent bonds)  
+   
+1) **Chemical Reactions (Change covalent bonds)**  
        * E.g. pulling atoms apart, or pushing atoms in place (like [mechano-chemistry](https://craiglab.chem.duke.edu/research/mechanochemistry/))
        * See which ways the atoms like to interact with each other and in which way not 
          (i.e.pushing and pulling atoms in some places/directions will yield chemical reaction, in other not)  
 
-1) Non-covalent interacitions between molecules
+2) **Non-covalent interacitions between molecules**
  * Molecules like to organized into structures (crystals, layers, ...) due to non-covalent bonds which are weaker than chemical interatctions
  * The advantage is that non-covalent interaction keep the molecule chemically un-affected (you cannot break it), so you can play with that like with well-defined LEGO-pieces, e.g. 
     * [Two-dimensional supramolecular chemistry with molecular Tinkertoys](https://www.pnas.org/doi/10.1073/pnas.052016299)
