@@ -1,16 +1,15 @@
 ## General Goal / Big Picture 
 
-Generally the goal is to create program when common people (as well as scientest) can interact with molecules and gain intuitive experience about their behaviour.
-  * *How it would feek like to live in the world of molecules*
+Generally the goal is to create program where common people (as well as scientists) can interact with molecules and gain intuitive experience of their behavior.
+  * *How it would feel like to live in the world of molecules?* :-)
 
 This means:
 
-* Be able ***touch*** molecules and
-
-1) Chemical Reactions (Change colvalent bonds)  
-* cause chemical reaction by your touch
-   * E.g. bu pulling atoms appart, or pushing atoms in place (like mechanochemistry)
-   * See which ways the atoms like to interact and which way not (pushing and pulling atoms in some places/directions will yield chemical reaction, in other not)  
+* Be able ***touch*** molecules and do with them
+   1) Chemical Reactions (Change colvalent bonds)  
+       * E.g. pulling atoms apart, or pushing atoms in place (like [mechano-chemistry](https://craiglab.chem.duke.edu/research/mechanochemistry/))
+       * See which ways the atoms like to interact with each other and in which way not 
+         (i.e.pushing and pulling atoms in some places/directions will yield chemical reaction, in other not)  
 
 1) Non-covalent interacitions between molecules
  * Molecules like to organized into structures (crystals, layers, ...) due to non-covalent bonds which are weaker than chemical interatctions
