@@ -20,6 +20,11 @@ This means:
     * [Diversifying Databases of Metal Organic Frameworks for High-Throughput Computational Screenin](https://pubs.acs.org/doi/10.1021/acsami.1c16220)
     * [Understanding the diversity of the metal-organic framework ecosystem](https://www.nature.com/articles/s41467-020-17755-8) )
 
+## World Of Molecular Machines
+
+* [Eric Drexler | Molecular Systems Engineering Platform](https://www.youtube.com/watch?v=HjgjtAk-lws)
+
+
 ## References / Inspirations
 
 * [Molecular Manipulation Lab, Cristian Wagner, Julich](http://momalab.org/) 
